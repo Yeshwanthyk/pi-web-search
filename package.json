@@ -1,0 +1,28 @@
+{
+  "name": "pi-web-search",
+  "version": "0.1.0",
+  "description": "Simple Monid, Firecrawl, and Exa web search extension for Pi",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["pi-package", "pi", "web-search", "monid", "firecrawl", "exa"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yeshwanthyk/pi-web-search.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Yeshwanthyk/pi-web-search/issues"
+  },
+  "homepage": "https://github.com/Yeshwanthyk/pi-web-search#readme",
+  "files": ["index.ts", "search.ts", "README.md"],
+  "scripts": {
+    "test": "node --experimental-strip-types --test search.test.mjs"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "pi": {
+    "extensions": ["./index.ts"]
+  }
+}
